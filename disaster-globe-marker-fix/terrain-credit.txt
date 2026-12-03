@@ -1,2 +1,0 @@
-Terrain image: NOAA ETOPO1 global relief, distributed with Matplotlib Basemap data. https://www.ncei.noaa.gov/products/etopo-global-relief-model
-Street tiles: OpenStreetMap contributors, https://www.openstreetmap.org/copyright
